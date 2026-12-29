@@ -27,5 +27,15 @@ function mostrar() {
     'Baixe o jogo para entrar no mundo dos amigos.';
 }
 
+// Sem o jogo registrado, o navegador não faz nada, e calado. Se a página segue na frente, o jogo não abriu.
+document.getElementById('jogar').addEventListener('click', () => {
+  const nada = document.getElementById('nada');
+  nada.hidden = true;
+  let saiu = false;
+  const sair = () => { saiu = true; };
+  addEventListener('blur', sair, { once: true });
+  setTimeout(() => { removeEventListener('blur', sair); nada.hidden = saiu; }, 4000);
+});
+
 addEventListener('hashchange', mostrar);
 mostrar();
