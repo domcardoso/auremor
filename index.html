@@ -8,14 +8,7 @@
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#0d0f10">
 <title>Auremor</title>
-<meta property="og:type" content="website">
-<meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Convite para Auremor">
-<meta property="og:description" content="Mundo aberto para jogar com os amigos, no Windows.">
-<meta property="og:url" content="https://domcardoso.github.io/auremor/">
-<meta property="og:image" content="https://domcardoso.github.io/auremor/previa.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<!-- Sem quadro de prévia: o do mensageiro abre a página sem o convite, que vem depois do #. -->
 <link rel="icon" href="icone.png">
 <link rel="stylesheet" href="estilo.css">
 </head>
@@ -23,12 +16,13 @@
 <img class="cena" src="floresta.jpg" alt="" width="1920" height="1080">
 <main>
   <h1><img src="auremor.png" alt="Auremor" width="900" height="244"></h1>
-  <p id="recado" role="status">Baixe o jogo para entrar no mundo dos amigos.</p>
+  <p id="recado" role="status">Recebeu um convite? Este link veio sem ele. Volte à mensagem e abra o link comprido, que tem # no meio.</p>
   <nav id="acoes" aria-label="Entrar no jogo">
     <a id="jogar" class="acao" hidden>Jogar</a>
     <a id="baixar" class="acao" href="https://github.com/domcardoso/auremor/releases/latest/download/Auremor.zip">Baixar o jogo</a>
   </nav>
   <p id="nada" role="status" hidden>Se o jogo não abriu, a versão deste PC é antiga e não se atualiza sozinha. Clique em <b>Baixar o jogo</b>, extraia em uma pasta nova e abra o <b>Auremor.exe</b> uma vez. Depois clique em <b>Jogar</b> de novo.</p>
+  <p id="tenho">Já tem o jogo? Não precisa baixar de novo: ele se atualiza ao abrir.</p>
   <section id="primeira" hidden>
     <h2>Primeira vez, ou baixou pelo Drive?</h2>
     <ol>
