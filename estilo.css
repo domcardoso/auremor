@@ -16,6 +16,7 @@ nav { display: flex; flex-direction: column; gap: 12px; max-width: 440px; margin
 nav .acao:not([hidden]):first-of-type, #jogar[hidden] + .acao { background: var(--ouro); border-color: var(--ouro); color: #17130a; }
 .acao:hover { filter: brightness(1.12); }
 .acao:focus-visible { outline: 3px solid var(--claro); outline-offset: 3px; }
+#tenho { margin-top: 24px; max-width: 440px; color: var(--fraco); }
 #primeira { margin-top: 32px; max-width: 440px; color: var(--fraco); }
 h2 { font-size: 21px; font-weight: 700; color: var(--claro); }
 ol { margin-top: 8px; padding-left: 22px; }
